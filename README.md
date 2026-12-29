@@ -29,6 +29,10 @@
 
 Hayt, *Engineering Circuit Analysis* 9판 1~15장 (12·13장 제외)
 
+## 문서
+
+- [기능명세서](docs/functional-spec.md) (작성 예정)
+
 ## 4주 일정
 
 | 기간 | 할 일 (순서대로) | 끝났을 때 |
