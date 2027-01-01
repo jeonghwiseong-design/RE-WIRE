@@ -63,10 +63,10 @@
 
 | 작업 | 이렇게 확인해 보세요 | 범위 |
 |---|---|---|
-| [#5](https://github.com/jeonghwiseong-design/RE-WIRE/issues/5) | 수업에서 다룬 13개 장의 선수 개념을 따라갈 수 있나요? | 필수 |
-| [#9](https://github.com/jeonghwiseong-design/RE-WIRE/issues/9) | 어떤 잘못된 생각이 어떤 풀이로 나타나는지 교재 근거와 연결했나요? | 필수 |
-| [#11](https://github.com/jeonghwiseong-design/RE-WIRE/issues/11) | 같은 질문이라도 원인별로 예상되는 답이 다른지 검토했나요? | 필수 |
-| [#23](https://github.com/jeonghwiseong-design/RE-WIRE/issues/23) | 앞 단원에서 반복된 실수와 이번 문제만의 실수를 구별하나요? | 필수 |
+| [#5](https://github.com/jeonghwiseong-design/RE-WIRE/issues/5) | [장별 판단표](functional-spec.md#장별-오류-판단표)에서 노드법을 쓰면 KCL을 보고, 쓰지 않은 메시법은 제외하나요? | 필수 |
+| [#9](https://github.com/jeonghwiseong-design/RE-WIRE/issues/9) | 전압원을 단락했다면 전원 처리 대신 두 저항의 양 끝 노드를 확인하나요? | 필수 |
+| [#11](https://github.com/jeonghwiseong-design/RE-WIRE/issues/11) | [같은 2 ms](functional-spec.md#같은-2-ms를-구별하는-법)라도 2 kΩ을 썼을 때와 0.0005 s까지 맞혔을 때 첫 질문이 다른가요? | 필수 |
+| [#23](https://github.com/jeonghwiseong-design/RE-WIRE/issues/23) | 5·8장에서 반복된 병렬 오판을 묶되 15장의 Hz 환산 실수는 따로 남기나요? | 필수 |
 | [#26](https://github.com/jeonghwiseong-design/RE-WIRE/issues/26) | 후보를 가장 잘 구별할 질문이나 실험을 먼저 고르나요? | 필수 |
 | [#25](https://github.com/jeonghwiseong-design/RE-WIRE/issues/25) | 학생이 답하면 가능한 원인별 확률이 바뀌나요? 모호한 답은 다시 확인하나요? | 필수 |
 | [#27](https://github.com/jeonghwiseong-design/RE-WIRE/issues/27) | 기본 3회 뒤에는 동의를 받고 최대 2회만 더 묻나요? 확실하지 않으면 판단을 미루나요? | 필수 |
