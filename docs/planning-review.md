@@ -1,6 +1,6 @@
 # Circuit MRI · 103개 기획 결정
 
-[홈](../README.md)　·　[화면별 작업](issue-index.md)　·　[기능명세](functional-spec.md)　·　[기획 결정](planning-review.md)　·　[일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones)
+[홈](../README.md)　·　[학생의 풀이 따라가기](student-flow.md)　·　[화면별 작업](issue-index.md)　·　[기능명세](functional-spec.md)　·　[기획 결정](planning-review.md)　·　[일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones)
 
 **무엇을 만들기로 했는지** 확인하는 문서입니다. 화면의 최신 동작은 [기능명세서](functional-spec.md), 구현 순서는 [58개 작업 표](issue-index.md#개발-순서와-선행-작업)에서 확인하세요.
 

@@ -1,6 +1,6 @@
 # Circuit MRI 기능명세서
 
-[홈](../README.md)　·　[화면별 작업](issue-index.md)　·　[기능명세](functional-spec.md)　·　[기획 결정](planning-review.md)　·　[일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones)
+[홈](../README.md)　·　[학생의 풀이 따라가기](student-flow.md)　·　[화면별 작업](issue-index.md)　·　[기능명세](functional-spec.md)　·　[기획 결정](planning-review.md)　·　[일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones)
 
 **v0.4.2 · 개발 및 검수 기준**　RE-WIRE 기획 초안 · 2027.01.02
 
