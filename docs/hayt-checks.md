@@ -1,6 +1,6 @@
 # Hayt 9판에서 직접 확인한 10문항
 
-[홈](../README.md) · [검증 코드](check_hayt.py) · [회로 해석기](circuit_solver.py) · [복합 문제 진단 설계](advanced.md)
+[홈](../README.md) · [검증 코드](../tests/check_hayt.py) · [회로 해석기](../src/circuit_solver.py) · [복합 문제 진단 설계](advanced.md)
 
 **검증한 질문**　학생이 복잡한 회로를 가져왔을 때, 회로 조건을 정확히 읽었다면 비교 기준이 될 식과 값을 구할 수 있을까요?
 
@@ -72,7 +72,7 @@ A와 B 모두 k = 0을 썼습니다. A의 0 A를 다시 넣으면 k = 0이므로
 Python 3.10 이상, SymPy, ngspice 공유 라이브러리가 있는 환경에서 저장소 최상위 폴더를 기준으로 실행합니다.
 
 ```sh
-python3 docs/check_hayt.py
+python3 -m tests.check_hayt
 ```
 
 `--math-only`를 붙이면 ngspice 대조를 생략합니다. 오류가 나면 해당 검사가 중단됩니다. 원서 파일이나 API 키는 필요 없습니다.

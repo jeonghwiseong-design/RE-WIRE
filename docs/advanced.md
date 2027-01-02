@@ -1,6 +1,6 @@
 # 종속전원 RLC 문제에서 처음 틀린 줄 찾기
 
-[홈](../README.md) · [검산 코드](check_advanced.py) · [회로 해석기](circuit_solver.py) · [진단 기준](functional-spec.md#83-적응형-진단-기준)
+[홈](../README.md) · [검산 코드](../tests/check_advanced.py) · [회로 해석기](../src/circuit_solver.py) · [진단 기준](functional-spec.md#83-적응형-진단-기준)
 
 **팀이 만든 복합 문제**입니다. 전원 전압이 바뀌기 전의 직류 해석부터 과도응답, 라플라스 변환, 주파수 응답까지 연결합니다. 교재 원문을 풀었다는 의미는 아닙니다.
 
@@ -72,8 +72,8 @@ $$
 
 ```sh
 python3 -m pip install sympy
-python3 docs/check_advanced.py
-python3 docs/check_rc.py
+python3 -m tests.check_advanced
+python3 -m tests.check_rc
 ```
 
 공유 라이브러리가 없다면 첫 검사에 `--math-only`를 붙입니다. 이 모드에서는 ngspice 검증을 건너뜁니다.

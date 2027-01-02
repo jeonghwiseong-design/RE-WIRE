@@ -1,6 +1,6 @@
 # Circuit MRI 기능명세서
 
-[홈](../README.md) · [학습 과정](student-flow.md) · [개발 작업](issue-index.md) · [기능명세](functional-spec.md) · [기획 결정](planning-review.md)
+[홈](../README.md) · [학습 과정](student-flow.md) · [개발 작업](../planning/issue-index.md) · [기능명세](functional-spec.md) · [기획 결정](../planning/planning-review.md)
 
 **v0.4.2 · 개발 및 검수 기준** · [교재 10문항](hayt-checks.md) · [종속전원 RLC](advanced.md)
 
@@ -14,7 +14,7 @@
 <details>
 <summary><b>개발 구조와 사용 기술 보기</b></summary>
 
-[초기 구조도 열기](architecture.png)
+[초기 구조도 열기](../assets/architecture.png)
 
 초기 구조도는 기능 번호를 참고할 때 사용합니다. 진단은 기본 최대 3회, 학생이 동의하면 최대 2회 추가합니다.
 
@@ -435,7 +435,7 @@ Hayt 외 *Engineering Circuit Analysis* 9판의 1~11·14·15장(수업 기준 91
 
 #### 개발 전에 확인한 범위
 
-[검증 코드](check_rc.py) · 저장소 루트에서 `python3 docs/check_rc.py` 실행. Python 3.10 이상과 ngspice 공유 라이브러리가 필요하다. `--math-only`는 회로 검산을 건너뛴다. 코드의 정답과 분기 예시는 평가 전용으로 두고 모델 입력에서 제외한다.
+[검증 코드](../tests/check_rc.py) · 저장소 루트에서 `python3 -m tests.check_rc` 실행. Python 3.10 이상과 ngspice 공유 라이브러리가 필요하다. `--math-only`는 회로 검산을 건너뛴다. 코드의 정답과 분기 예시는 평가 전용으로 두고 모델 입력에서 제외한다.
 
 | R₁만 변경 | 이론 τ | 시뮬레이션 V(τ) | 14 ms 출력 | 이론 차단점에서 이득 크기 |
 |---|---:|---:|---:|---:|
