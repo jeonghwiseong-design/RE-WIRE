@@ -4,11 +4,26 @@
 
 한양대학교 융합전자공학부 전기회로이론 · RE-WIRE · 2026학년도 동계 HY-Agentic AI Challenge · Track 1
 
-[학생의 풀이 따라가기](docs/student-flow.md)　·　[화면별 개발 이슈](docs/issue-index.md)　·　[팀 작업 안내](#팀원은-여기서-시작하세요)　·　[검증 결과](docs/functional-spec.md#개발-전에-확인한-범위)
+[고난도 문제 따라가기](docs/advanced.md)　·　[기초 예시](docs/student-flow.md)　·　[화면별 개발 이슈](docs/issue-index.md)　·　[팀 작업 안내](#팀원은-여기서-시작하세요)　·　[검증 결과](docs/functional-spec.md#개발-전에-확인한-범위)
 
-> **개발 현황**　아래는 기획한 학습 과정입니다. 분압형 RC 회로 3종을 ngspice로 검산했습니다. 실제 손필기 인식률과 AI 진단 정확도는 아직 측정하지 않았습니다.
+> **개발 현황**　선형 회로 해석기를 만들고 RC 3종과 종속전원 RLC 3종을 ngspice로 검산했습니다. 아래 대화는 기획 예시입니다. 실제 손필기 인식률과 AI 진단 정확도는 아직 측정하지 않았습니다.
 
-## 두 학생이 똑같이 2 ms라고 썼습니다
+## 종속전원 RLC 문제에서 어디까지 돌아가야 할까요?
+
+전원을 바꾼 뒤 출력 전압을 구하는 문제입니다. 두 학생 모두 **커패시터 전류식에서 초기 전압 항을 빠뜨린 것처럼** 보입니다. 그런데 바로 앞줄이 다릅니다.
+
+| 학생이 적은 초기 전압 | 처음 확인할 곳 | 앱의 질문 예시 |
+|---|---|---|
+| A · 0 V | 직류 정상상태와 노드 전압 | “커패시터에 전류가 흐르지 않으면 양단 전압도 0인가요?” |
+| B · 3 V | 단방향 라플라스 변환 | “초기 전압 3 V를 변환식이나 등가전원 중 어디에 반영했나요?” |
+
+A가 쓴 0 V를 대입하면 다음 줄은 맞습니다. 이 경우 변환까지 틀렸다고 세지 않습니다. B가 다른 식에 이미 초기값을 반영했다면 그 풀이도 인정해야 합니다.
+
+**[문제와 기준 풀이](docs/advanced.md) · [실행 결과와 한계](docs/advanced.md#어디까지-실행해-봤나요) · [회로 해석 코드](docs/circuit_solver.py)**
+
+## 기초 예시에서도 같은 원칙을 씁니다
+
+두 학생 모두 **2 ms**라고 적었습니다.
 
 커패시터가 얼마나 빨리 충전되는지 묻는 문제입니다. 정답은 **0.5 ms**입니다. 두 학생이 마지막에 적은 답은 같지만 중간식을 보면 먼저 확인할 곳이 다릅니다.
 
@@ -66,6 +81,8 @@ flowchart TD
 저장소 최상위 폴더에서 Python 3.10 이상과 ngspice 공유 라이브러리로 실행합니다.
 
 ```sh
+python3 -m pip install sympy
+python3 docs/check_advanced.py
 python3 docs/check_rc.py
 ```
 
@@ -80,7 +97,7 @@ python3 docs/check_rc.py
 <details>
 <summary><b>수업 범위와 참고 교재</b></summary>
 
-Hayt 외 *Engineering Circuit Analysis* 9판 1~15장 중 12·13장을 제외한 13개 장, 91개 절을 기준으로 개념을 연결합니다. 첫 시뮬레이션은 분압형 RC 회로부터 검증합니다.
+Hayt 외 *Engineering Circuit Analysis* 9판 1~15장 중 12·13장을 제외한 13개 장, 91개 절을 기준으로 개념을 연결합니다. 교재 전 범위의 문제 해결 성능은 아직 검증 전입니다.
 
 회로이론을 먼저 듣고 다음 학기 신호와 시스템에서 변환의 의미를 배운 경험을 반영했습니다. s 영역과 주파수 응답이 낯선 학생은 필요할 때만 Ulaby·Yagle의 *Signals & Systems: Theory and Applications* 2판을 참고한 보충 설명을 펼칠 수 있습니다.
 
@@ -98,7 +115,7 @@ Hayt 외 *Engineering Circuit Analysis* 9판 1~15장 중 12·13장을 제외한 
 | 학생 화면 | Streamlit |
 | 사진 인식과 설명 | Claude API |
 | 원인 추적과 질문 선택 | Python · NetworkX |
-| 회로 검산 | ngspice · Python |
+| 회로 검산 | SymPy 수정 노드 해석 · ngspice |
 | 학습 기록 | SQLite |
 
 </details>
