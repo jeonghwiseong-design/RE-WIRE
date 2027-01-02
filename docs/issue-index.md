@@ -1,10 +1,8 @@
 # Circuit MRI 화면별 작업 안내
 
-[홈](../README.md) · [고난도 문제](advanced.md)　·　[학생의 풀이 따라가기](student-flow.md)　·　[화면별 작업](issue-index.md)　·　[기능명세](functional-spec.md)　·　[기획 결정](planning-review.md)　·　[일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones)
+[홈](../README.md) · [학습 과정](student-flow.md) · [개발 작업](issue-index.md) · [기능명세](functional-spec.md) · [기획 결정](planning-review.md)
 
-**첫 통합 점검**　[#6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) RC 검산 후 [#14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14)의 [종속전원 RLC 사례](advanced.md)를 [#21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21)에서 함께 확인합니다. 나머지 회로 확장은 별도입니다.
-
-**학생이 보는 순서로 찾으세요.** 아래 표에서 화면을 고르고, 확인할 동작 옆의 번호를 누르면 해당 이슈가 열립니다.
+**필수 32건**은 바로 보입니다. 확장 22건과 후속 4건은 해당 화면 아래에서 펼칠 수 있습니다.
 
 | 찾는 기능 | 바로 가기 |
 |---|---|
@@ -13,8 +11,23 @@
 | 이해했는지 확인할 때 | [반례 실험](#06-회로를-바꿔-실험하면) · [재평가](#07-원리를-이해하고-다시-풀면) · [개념 지도와 복습](#08-학습을-마치고-돌아오면) |
 | 개발하고 점검할 때 | [팀 검수](#09-팀에서-준비하고-검수할-일) · [선행 작업 표](#개발-순서와-선행-작업) · [검증 결과](functional-spec.md#개발-전에-확인한-범위) |
 
-**58개 작업**　필수 32건(P0) · 확장 22건(P1) · 후속 4건(P2)  
-개발할 때는 아래 화면 순서보다 각 이슈의 선행 작업을 먼저 확인하세요.
+<details>
+<summary><b>역할별 시작점과 첫 통합 점검</b></summary>
+
+먼저 [역할과 일정 #1](https://github.com/jeonghwiseong-design/RE-WIRE/issues/1)을 함께 확인하세요. **103개**는 기획에서 정한 세부 동작의 수이고, **58개**는 이를 묶은 GitHub 작업 수입니다.
+
+| 하려는 일 | 먼저 열어볼 곳 |
+|---|---|
+| **기획** · 어떤 답을 근거로 판단할지 정하기 | [두 풀이 비교 #2](https://github.com/jeonghwiseong-design/RE-WIRE/issues/2) → [장별 판단표](functional-spec.md#장별-오류-판단표) |
+| **개발** · 사진 인식과 계산 연결하기 | [역할 분리 #3](https://github.com/jeonghwiseong-design/RE-WIRE/issues/3) → [기록 #4](https://github.com/jeonghwiseong-design/RE-WIRE/issues/4) 또는 [RC 계산기 #6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) |
+| **공동 검수** · 사진 한 장으로 처음부터 확인하기 | [첫 배포 점검 #21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21) → [검수 시나리오 9개](functional-spec.md#85-인수-시나리오와-자체-검증) |
+
+[58개 작업과 선행 관계](issue-index.md#개발-순서와-선행-작업)　·　[기능명세서](functional-spec.md)　·　[103개 기획 결정](planning-review.md)　·　[전체 이슈](https://github.com/jeonghwiseong-design/RE-WIRE/issues)
+
+
+**첫 통합 점검**　[#6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) RC 검산 후 [#14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14)의 [종속전원 RLC 사례](advanced.md)를 [#21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21)에서 함께 확인합니다. 나머지 회로 확장은 별도입니다.
+
+</details>
 
 ## 01 처음 앱을 열면
 
@@ -23,9 +36,17 @@
 | 작업 | 이렇게 확인해 보세요 | 범위 |
 |---|---|---|
 | [#8](https://github.com/jeonghwiseong-design/RE-WIRE/issues/8) | 왼쪽에 질문 하나, 오른쪽에 지금 필요한 회로나 파형이 보이나요? | 필수 |
+
+<details>
+<summary><b>확장·후속 3건 보기</b></summary>
+
+| 작업 | 이렇게 확인해 보세요 | 범위 |
+|---|---|---|
 | [#57](https://github.com/jeonghwiseong-design/RE-WIRE/issues/57) | 처음 온 학생에게는 예제가, 풀이가 남은 학생에게는 이어하기가 보이나요? | 확장 |
 | [#48](https://github.com/jeonghwiseong-design/RE-WIRE/issues/48) | 태블릿을 세로로 돌려도 수식과 제출 버튼이 잘 보이나요? | 확장 |
 | [#13](https://github.com/jeonghwiseong-design/RE-WIRE/issues/13) | 어두운 화면에서도 전압 극성과 회로선이 분명한가요? | 후속 |
+
+</details>
 
 [↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
@@ -39,9 +60,17 @@
 | [#17](https://github.com/jeonghwiseong-design/RE-WIRE/issues/17) | 이름을 가리고 전송할 부분을 확인할 수 있나요? 확인 후 원본을 지우나요? | 필수 |
 | [#18](https://github.com/jeonghwiseong-design/RE-WIRE/issues/18) | 손으로 그린 전류 화살표를 실제 전류원으로 잘못 읽지 않나요? | 필수 |
 | [#19](https://github.com/jeonghwiseong-design/RE-WIRE/issues/19) | 1 kΩ을 7 kΩ으로 읽었다면 그 값만 고치고 다시 계산할 수 있나요? | 필수 |
+
+<details>
+<summary><b>확장·후속 3건 보기</b></summary>
+
+| 작업 | 이렇게 확인해 보세요 | 범위 |
+|---|---|---|
 | [#44](https://github.com/jeonghwiseong-design/RE-WIRE/issues/44) | 풀이 사진이 여러 장이면 순서를 정하고 원하는 소문항을 고를 수 있나요? | 확장 |
 | [#47](https://github.com/jeonghwiseong-design/RE-WIRE/issues/47) | 수식을 누르면 대응하는 소자와 사진 속 위치를 찾을 수 있나요? | 확장 |
 | [#55](https://github.com/jeonghwiseong-design/RE-WIRE/issues/55) | 사진을 확대해 특정 지점만 표시하고 질문할 수 있나요? | 후속 |
+
+</details>
 
 [↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
@@ -52,8 +81,16 @@
 | 작업 | 이렇게 확인해 보세요 | 범위 |
 |---|---|---|
 | [#16](https://github.com/jeonghwiseong-design/RE-WIRE/issues/16) | 오답·중단·시작 불가·정답 불안에 따라 다르게 시작하나요? 정답 확신 5단계와 원리 설명 4단계를 구분하나요? | 필수 |
+
+<details>
+<summary><b>확장·후속 2건 보기</b></summary>
+
+| 작업 | 이렇게 확인해 보세요 | 범위 |
+|---|---|---|
 | [#45](https://github.com/jeonghwiseong-design/RE-WIRE/issues/45) | 사진을 읽는 동안 자기평가를 할 수 있고 답이 먼저 노출되지 않나요? | 확장 |
 | [#46](https://github.com/jeonghwiseong-design/RE-WIRE/issues/46) | 중간에 다른 질문을 해도 원래 풀던 단계로 돌아오나요? | 확장 |
+
+</details>
 
 [↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
@@ -67,7 +104,15 @@
 | [#6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) | 0.0005 s와 0.5 ms를 같은 답으로 인정하나요? | 필수 |
 | [#10](https://github.com/jeonghwiseong-design/RE-WIRE/issues/10) | 이론값과 시뮬레이션이 다르면 학생의 오답 처리를 중단하나요? | 필수 |
 | [#22](https://github.com/jeonghwiseong-design/RE-WIRE/issues/22) | 첫 줄의 잘못된 저항값 때문에 생긴 뒤쪽 계산 오류를 구별하나요? | 필수 |
+
+<details>
+<summary><b>확장·후속 1건 보기</b></summary>
+
+| 작업 | 이렇게 확인해 보세요 | 범위 |
+|---|---|---|
 | [#14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14) | 다른 회로를 추가할 때 검산할 수 있는 조건을 분명히 표시하나요? | 확장 |
+
+</details>
 
 [↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
@@ -84,9 +129,17 @@
 | [#26](https://github.com/jeonghwiseong-design/RE-WIRE/issues/26) | 후보를 가장 잘 구별할 질문이나 실험을 먼저 고르나요? | 필수 |
 | [#25](https://github.com/jeonghwiseong-design/RE-WIRE/issues/25) | 학생이 답하면 가능한 원인별 확률이 바뀌나요? 모호한 답은 다시 확인하나요? | 필수 |
 | [#27](https://github.com/jeonghwiseong-design/RE-WIRE/issues/27) | 기본 3회 뒤에는 동의를 받고 최대 2회만 더 묻나요? 확실하지 않으면 판단을 미루나요? | 필수 |
+
+<details>
+<summary><b>확장·후속 3건 보기</b></summary>
+
+| 작업 | 이렇게 확인해 보세요 | 범위 |
+|---|---|---|
 | [#49](https://github.com/jeonghwiseong-design/RE-WIRE/issues/49) | 이미 고친 실수와 최근 반복한 실수를 다르게 반영하나요? | 확장 |
 | [#50](https://github.com/jeonghwiseong-design/RE-WIRE/issues/50) | 어떤 답 때문에 진단이 바뀌었는지 학생이 펼쳐 볼 수 있나요? | 확장 |
 | [#15](https://github.com/jeonghwiseong-design/RE-WIRE/issues/15) | 처음 보는 풀이 오류는 검토를 거친 뒤에만 진단에 쓰나요? | 확장 |
+
+</details>
 
 [↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
@@ -98,9 +151,17 @@
 |---|---|---|
 | [#24](https://github.com/jeonghwiseong-design/RE-WIRE/issues/24) | 학생이 생각한 규칙과 올바른 규칙의 결과가 분명히 갈리는 회로를 골랐나요? | 필수 |
 | [#28](https://github.com/jeonghwiseong-design/RE-WIRE/issues/28) | 예측을 제출한 뒤 두 곡선을 같은 축에서 비교할 수 있나요? | 필수 |
+
+<details>
+<summary><b>확장·후속 3건 보기</b></summary>
+
+| 작업 | 이렇게 확인해 보세요 | 범위 |
+|---|---|---|
 | [#35](https://github.com/jeonghwiseong-design/RE-WIRE/issues/35) | 저항을 연속으로 바꾸면 마지막에 선택한 값의 결과가 보이나요? | 확장 |
 | [#43](https://github.com/jeonghwiseong-design/RE-WIRE/issues/43) | 파형을 확대해서 원하는 순간의 전압을 읽을 수 있나요? | 확장 |
 | [#51](https://github.com/jeonghwiseong-design/RE-WIRE/issues/51) | 원인이 여러 개라면 어떤 것부터 고쳐야 하는지 알려주나요? | 확장 |
+
+</details>
 
 [↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
@@ -113,9 +174,17 @@
 | [#29](https://github.com/jeonghwiseong-design/RE-WIRE/issues/29) | 학생이 사용한 기호와 방향을 유지하면서 고칠 식을 보여주나요? | 필수 |
 | [#30](https://github.com/jeonghwiseong-design/RE-WIRE/issues/30) | 답은 맞지만 이유가 틀렸을 때 두 결과를 따로 보여주나요? | 필수 |
 | [#31](https://github.com/jeonghwiseong-design/RE-WIRE/issues/31) | 새 풀이가 있을 때만 다시 진단하고 두 번 뒤에는 복습으로 넘기나요? | 필수 |
+
+<details>
+<summary><b>확장·후속 3건 보기</b></summary>
+
+| 작업 | 이렇게 확인해 보세요 | 범위 |
+|---|---|---|
 | [#36](https://github.com/jeonghwiseong-design/RE-WIRE/issues/36) | 요청했을 때만 신호와 시스템에서 배울 수학적 배경을 펼치나요? | 확장 |
 | [#42](https://github.com/jeonghwiseong-design/RE-WIRE/issues/42) | 현재 문제의 기호와 조건에 맞는 교재 설명을 찾나요? | 확장 |
 | [#52](https://github.com/jeonghwiseong-design/RE-WIRE/issues/52) | 같은 개념을 새 조건에 적용하는 문제의 난이도를 조절할 수 있나요? | 확장 |
+
+</details>
 
 [↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
@@ -126,6 +195,12 @@
 | 작업 | 이렇게 확인해 보세요 | 범위 |
 |---|---|---|
 | [#32](https://github.com/jeonghwiseong-design/RE-WIRE/issues/32) | 미확인·확인 필요·취약·숙달을 구분하고 같은 실수를 중복 집계하지 않나요? | 필수 |
+
+<details>
+<summary><b>확장·후속 7건 보기</b></summary>
+
+| 작업 | 이렇게 확인해 보세요 | 범위 |
+|---|---|---|
 | [#37](https://github.com/jeonghwiseong-design/RE-WIRE/issues/37) | 지금 풀던 문제의 지도와 전체 수업 지도를 오갈 수 있나요? | 확장 |
 | [#39](https://github.com/jeonghwiseong-design/RE-WIRE/issues/39) | 자신 있게 틀렸던 개념과 이후에 고친 기록을 볼 수 있나요? | 확장 |
 | [#41](https://github.com/jeonghwiseong-design/RE-WIRE/issues/41) | 가장 먼저 복습할 개념과 그 이유를 함께 보여주나요? | 확장 |
@@ -133,6 +208,8 @@
 | [#56](https://github.com/jeonghwiseong-design/RE-WIRE/issues/56) | 지난 오답을 찾아 같은 문제 또는 다른 변형 문제로 다시 풀 수 있나요? | 확장 |
 | [#54](https://github.com/jeonghwiseong-design/RE-WIRE/issues/54) | 잘못된 진단에 이의를 제기하고 정정 결과를 지도에 반영할 수 있나요? | 확장 |
 | [#58](https://github.com/jeonghwiseong-design/RE-WIRE/issues/58) | 시험 범위로 좁혀 1일·3일·7일 뒤 복습할 문제를 볼 수 있나요? | 후속 |
+
+</details>
 
 [↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
@@ -151,7 +228,15 @@
 | [#33](https://github.com/jeonghwiseong-design/RE-WIRE/issues/33) | 13개 장의 대표 문제로 입력부터 재평가까지 흐름을 확인했나요? | 필수 |
 | [#34](https://github.com/jeonghwiseong-design/RE-WIRE/issues/34) | 두 사람이 판정을 대조하고 수정한 뒤 이전에 되던 문제도 다시 풀어 봤나요? | 필수 |
 | [#40](https://github.com/jeonghwiseong-design/RE-WIRE/issues/40) | 제출할 버전을 정하고 심사 기간 동안 링크를 유지할 수 있나요? | 필수 |
+
+<details>
+<summary><b>확장·후속 1건 보기</b></summary>
+
+| 작업 | 이렇게 확인해 보세요 | 범위 |
+|---|---|---|
 | [#59](https://github.com/jeonghwiseong-design/RE-WIRE/issues/59) | 팀만 버전별 실패 사례와 검사 결과를 확인할 수 있나요? | 후속 |
+
+</details>
 
 [↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
