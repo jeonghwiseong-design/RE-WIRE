@@ -1,6 +1,6 @@
 # 종속전원 RLC 문제에서 처음 틀린 줄 찾기
 
-[홈](../README.md) · [검산 코드](../tests/check_advanced.py) · [회로 해석기](../src/circuit_solver.py) · [진단 기준](functional-spec.md#83-적응형-진단-기준)
+[← 전체 안내](https://github.com/jeonghwiseong-design/RE-WIRE#문서-안내) · [검산 코드](../tests/check_advanced.py) · [회로 해석기](../src/circuit_solver.py)
 
 **팀이 만든 복합 문제**입니다. 전원 전압이 바뀌기 전의 직류 해석부터 과도응답, 라플라스 변환, 주파수 응답까지 연결합니다. 교재 원문을 풀었다는 의미는 아닙니다.
 
@@ -102,4 +102,4 @@ python3 -m tests.check_rc
 
 두 팀원이 Hayt 9판 수업 범위에서 서로 다른 회로의 연습문제를 골라 한 명은 독립 풀이를 만들고 다른 한 명은 정답을 가린 채 앱에 입력합니다. 장·문항 번호, 해법, 기준값, 최초로 다른 줄, 기대 질문, 실제 질문, 보류 이유를 남깁니다. 정답 풀이·기초 오류·심화 오류·다른 정당한 풀이를 각각 시험합니다. 개발에 쓴 문제와 최종 확인 문제는 분리합니다. 교재 지문과 해설 원본은 올리지 않습니다.
 
-[기능명세](functional-spec.md) · [회로 확장 작업 #14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14) · [쉬운 RC 예시](student-flow.md)
+[회로 확장 작업 #14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14) · [쉬운 RC 예시](student-flow.md)

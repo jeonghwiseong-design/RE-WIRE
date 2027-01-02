@@ -1,6 +1,6 @@
 # Hayt 9판에서 직접 확인한 10문항
 
-[홈](../README.md) · [검증 코드](../tests/check_hayt.py) · [회로 해석기](../src/circuit_solver.py) · [복합 문제 진단 설계](advanced.md)
+[← 전체 안내](https://github.com/jeonghwiseong-design/RE-WIRE#문서-안내) · [검증 코드](../tests/check_hayt.py) · [회로 해석기](../src/circuit_solver.py)
 
 **검증한 질문**　학생이 복잡한 회로를 가져왔을 때, 회로 조건을 정확히 읽었다면 비교 기준이 될 식과 값을 구할 수 있을까요?
 
