@@ -1,6 +1,6 @@
 # Circuit MRI 화면별 작업 안내
 
-[홈](../README.md) · [학습 과정](student-flow.md) · [개발 작업](issue-index.md) · [기능명세](functional-spec.md) · [기획 결정](planning-review.md)
+[홈](../README.md) · [학습 과정](../docs/student-flow.md) · [개발 작업](issue-index.md) · [기능명세](../docs/functional-spec.md) · [기획 결정](planning-review.md)
 
 **필수 32건**은 바로 보입니다. 확장 22건과 후속 4건은 해당 화면 아래에서 펼칠 수 있습니다.
 
@@ -9,7 +9,7 @@
 | 문제를 가져올 때 | [첫 화면](#01-처음-앱을-열면) · [사진과 필기](#02-필기한-사진을-올리면) · [풀이 상태](#03-풀이-상태를-알려주면) |
 | 원인을 찾을 때 | [회로 검산](#04-회로와-계산을-확인하면) · [진단 질문](#05-왜-틀렸는지-좁혀-가면) |
 | 이해했는지 확인할 때 | [반례 실험](#06-회로를-바꿔-실험하면) · [재평가](#07-원리를-이해하고-다시-풀면) · [개념 지도와 복습](#08-학습을-마치고-돌아오면) |
-| 개발하고 점검할 때 | [팀 검수](#09-팀에서-준비하고-검수할-일) · [선행 작업 표](#개발-순서와-선행-작업) · [검증 결과](functional-spec.md#개발-전에-확인한-범위) |
+| 개발하고 점검할 때 | [팀 검수](#09-팀에서-준비하고-검수할-일) · [선행 작업 표](#개발-순서와-선행-작업) · [검증 결과](../docs/functional-spec.md#개발-전에-확인한-범위) |
 
 <details>
 <summary><b>역할별 시작점과 첫 통합 점검</b></summary>
@@ -18,14 +18,14 @@
 
 | 하려는 일 | 먼저 열어볼 곳 |
 |---|---|
-| **기획** · 어떤 답을 근거로 판단할지 정하기 | [두 풀이 비교 #2](https://github.com/jeonghwiseong-design/RE-WIRE/issues/2) → [장별 판단표](functional-spec.md#장별-오류-판단표) |
+| **기획** · 어떤 답을 근거로 판단할지 정하기 | [두 풀이 비교 #2](https://github.com/jeonghwiseong-design/RE-WIRE/issues/2) → [장별 판단표](../docs/functional-spec.md#장별-오류-판단표) |
 | **개발** · 사진 인식과 계산 연결하기 | [역할 분리 #3](https://github.com/jeonghwiseong-design/RE-WIRE/issues/3) → [기록 #4](https://github.com/jeonghwiseong-design/RE-WIRE/issues/4) 또는 [RC 계산기 #6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) |
-| **공동 검수** · 사진 한 장으로 처음부터 확인하기 | [첫 배포 점검 #21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21) → [검수 시나리오 9개](functional-spec.md#85-인수-시나리오와-자체-검증) |
+| **공동 검수** · 사진 한 장으로 처음부터 확인하기 | [첫 배포 점검 #21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21) → [검수 시나리오 9개](../docs/functional-spec.md#85-인수-시나리오와-자체-검증) |
 
-[58개 작업과 선행 관계](issue-index.md#개발-순서와-선행-작업)　·　[기능명세서](functional-spec.md)　·　[103개 기획 결정](planning-review.md)　·　[전체 이슈](https://github.com/jeonghwiseong-design/RE-WIRE/issues)
+[58개 작업과 선행 관계](issue-index.md#개발-순서와-선행-작업)　·　[기능명세서](../docs/functional-spec.md)　·　[103개 기획 결정](planning-review.md)　·　[전체 이슈](https://github.com/jeonghwiseong-design/RE-WIRE/issues)
 
 
-**첫 통합 점검**　[#6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) RC 검산 후 [#14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14)의 [종속전원 RLC 사례](advanced.md)를 [#21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21)에서 함께 확인합니다. 나머지 회로 확장은 별도입니다.
+**첫 통합 점검**　[#6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) RC 검산 후 [#14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14)의 [종속전원 RLC 사례](../docs/advanced.md)를 [#21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21)에서 함께 확인합니다. 나머지 회로 확장은 별도입니다.
 
 </details>
 
@@ -122,9 +122,9 @@
 
 | 작업 | 이렇게 확인해 보세요 | 범위 |
 |---|---|---|
-| [#5](https://github.com/jeonghwiseong-design/RE-WIRE/issues/5) | [장별 판단표](functional-spec.md#장별-오류-판단표)에서 노드법을 쓰면 KCL을 보고, 쓰지 않은 메시법은 제외하나요? | 필수 |
+| [#5](https://github.com/jeonghwiseong-design/RE-WIRE/issues/5) | [장별 판단표](../docs/functional-spec.md#장별-오류-판단표)에서 노드법을 쓰면 KCL을 보고, 쓰지 않은 메시법은 제외하나요? | 필수 |
 | [#9](https://github.com/jeonghwiseong-design/RE-WIRE/issues/9) | 전압원을 단락했다면 전원 처리 대신 두 저항의 양 끝 노드를 확인하나요? | 필수 |
-| [#11](https://github.com/jeonghwiseong-design/RE-WIRE/issues/11) | [같은 2 ms](functional-spec.md#같은-2-ms를-구별하는-법)라도 2 kΩ을 썼을 때와 0.0005 s까지 맞혔을 때 첫 질문이 다른가요? | 필수 |
+| [#11](https://github.com/jeonghwiseong-design/RE-WIRE/issues/11) | [같은 2 ms](../docs/functional-spec.md#같은-2-ms를-구별하는-법)라도 2 kΩ을 썼을 때와 0.0005 s까지 맞혔을 때 첫 질문이 다른가요? | 필수 |
 | [#23](https://github.com/jeonghwiseong-design/RE-WIRE/issues/23) | 5·8장에서 반복된 병렬 오판을 묶되 15장의 Hz 환산 실수는 따로 남기나요? | 필수 |
 | [#26](https://github.com/jeonghwiseong-design/RE-WIRE/issues/26) | 후보를 가장 잘 구별할 질문이나 실험을 먼저 고르나요? | 필수 |
 | [#25](https://github.com/jeonghwiseong-design/RE-WIRE/issues/25) | 학생이 답하면 가능한 원인별 확률이 바뀌나요? 모호한 답은 다시 확인하나요? | 필수 |

@@ -1,6 +1,6 @@
 # Circuit MRI · 103개 기획 결정
 
-[홈](../README.md) · [학습 과정](student-flow.md) · [개발 작업](issue-index.md) · [기능명세](functional-spec.md) · [기획 결정](planning-review.md)
+[홈](../README.md) · [학습 과정](../docs/student-flow.md) · [개발 작업](issue-index.md) · [기능명세](../docs/functional-spec.md) · [기획 결정](planning-review.md)
 
 [주차별 일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones) · [작업 순서](issue-index.md#개발-순서와-선행-작업)
 
@@ -34,7 +34,7 @@
 <summary><b>기획 당시 기준과 역할 분담 · 2026.12.30 / v0.3</b></summary>
 
 
-[기능명세서](functional-spec.md) · [저장소](https://github.com/jeonghwiseong-design/RE-WIRE) · UI 시안 v0.2 (팀 내부)
+[기능명세서](../docs/functional-spec.md) · [저장소](https://github.com/jeonghwiseong-design/RE-WIRE) · UI 시안 v0.2 (팀 내부)
 
 - 입력 기준은 SET 01~20에서 선택한 001~103, 기존 CircuitMRI_Issues_102.csv, 저장소 README와 기능명세서다. 숫자 001~103은 결정 ID다. R-1.01 등은 개발 초안 ID이며 실제 GitHub 번호가 아니다.
 - 기능 선택은 확정됐다. 아래 배치·일정 조정·임계값은 제안이다. 개수는 구현량이나 진척률이 아니다. 현재 구현 여부는 작업별 체크리스트에서 관리한다.
@@ -45,7 +45,7 @@
 
 ## 1. 먼저 배포할 범위
 
-**복합 문제 우선 검수**　[종속전원 RLC 사례](advanced.md)를 첫 통합 점검에 포함한다. 기초 오류와 변환 오류가 다른 질문으로 이어지는지 확인한다. 해석기 단독 실행 결과와 앱 전체 시험은 분리한다.
+**복합 문제 우선 검수**　[종속전원 RLC 사례](../docs/advanced.md)를 첫 통합 점검에 포함한다. 기초 오류와 변환 오류가 다른 질문으로 이어지는지 확인한다. 해석기 단독 실행 결과와 앱 전체 시험은 분리한다.
 
 | 제안 | 결정 수 | 완료의 의미 |
 |---|---:|---|
