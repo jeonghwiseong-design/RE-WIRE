@@ -1,6 +1,8 @@
 # Circuit MRI 화면별 작업 안내
 
-[홈](../README.md)　·　[학생의 풀이 따라가기](student-flow.md)　·　[화면별 작업](issue-index.md)　·　[기능명세](functional-spec.md)　·　[기획 결정](planning-review.md)　·　[일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones)
+[홈](../README.md) · [고난도 문제](advanced.md)　·　[학생의 풀이 따라가기](student-flow.md)　·　[화면별 작업](issue-index.md)　·　[기능명세](functional-spec.md)　·　[기획 결정](planning-review.md)　·　[일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones)
+
+**첫 통합 점검**　[#6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) RC 검산 후 [#14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14)의 [종속전원 RLC 사례](advanced.md)를 [#21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21)에서 함께 확인합니다. 나머지 회로 확장은 별도입니다.
 
 **학생이 보는 순서로 찾으세요.** 아래 표에서 화면을 고르고, 확인할 동작 옆의 번호를 누르면 해당 이슈가 열립니다.
 

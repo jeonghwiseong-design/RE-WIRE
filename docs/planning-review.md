@@ -1,6 +1,6 @@
 # Circuit MRI · 103개 기획 결정
 
-[홈](../README.md)　·　[학생의 풀이 따라가기](student-flow.md)　·　[화면별 작업](issue-index.md)　·　[기능명세](functional-spec.md)　·　[기획 결정](planning-review.md)　·　[일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones)
+[홈](../README.md) · [고난도 문제](advanced.md)　·　[학생의 풀이 따라가기](student-flow.md)　·　[화면별 작업](issue-index.md)　·　[기능명세](functional-spec.md)　·　[기획 결정](planning-review.md)　·　[일정](https://github.com/jeonghwiseong-design/RE-WIRE/milestones)
 
 **무엇을 만들기로 했는지** 확인하는 문서입니다. 화면의 최신 동작은 [기능명세서](functional-spec.md), 구현 순서는 [58개 작업 표](issue-index.md#개발-순서와-선행-작업)에서 확인하세요.
 
@@ -29,6 +29,8 @@
 </details>
 
 ## 1. 먼저 배포할 범위
+
+**복합 문제 우선 검수**　[종속전원 RLC 사례](advanced.md)를 첫 통합 점검에 포함한다. 기초 오류와 변환 오류가 다른 질문으로 이어지는지 확인한다. 해석기 단독 실행 결과와 앱 전체 시험은 분리한다.
 
 | 제안 | 결정 수 | 완료의 의미 |
 |---|---:|---|
