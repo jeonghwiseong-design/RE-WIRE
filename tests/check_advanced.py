@@ -1,10 +1,10 @@
-"""Run from docs with Python 3.10+, SymPy and libngspice. Fixed test decks only."""
+"""Run python3 -m tests.check_advanced from the repository root with Python 3.10+, SymPy and libngspice. Fixed test decks only."""
 import ctypes as ct
 import ctypes.util
 import math
 import sys
-from check_rc import check, value
-from circuit_solver import audit_steps, feedback_rules, example, solve, probe, s, t, sp
+from .check_rc import check, value
+from src.circuit_solver import audit_steps, feedback_rules, example, solve, probe, s, t, sp
 
 
 def cases():

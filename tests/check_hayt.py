@@ -1,13 +1,13 @@
 """Hayt 9e: manually normalized numeric checks, not OCR or grading.
-Run python3 docs/check_hayt.py. No scans, problem texts or answer manual.
+Run python3 -m tests.check_hayt. No scans, problem texts or answer manual.
 """
 import math
 import cmath
 import sys
 import ctypes as ct
 import ctypes.util
-from circuit_solver import sp, s, t, solve, audit_steps
-from check_rc import check, value
+from src.circuit_solver import sp, s, t, solve, audit_steps
+from .check_rc import check, value
 
 
 def near(x, y, tol):
