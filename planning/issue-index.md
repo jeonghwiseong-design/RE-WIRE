@@ -1,6 +1,6 @@
 # Circuit MRI 화면별 작업 안내
 
-[홈](../README.md) · [학습 과정](../docs/student-flow.md) · [개발 작업](issue-index.md) · [기능명세](../docs/functional-spec.md) · [기획 결정](planning-review.md)
+[← 전체 안내](https://github.com/jeonghwiseong-design/RE-WIRE#문서-안내) · [기능별 완료 기준](../docs/functional-spec.md) · [전체 이슈](https://github.com/jeonghwiseong-design/RE-WIRE/issues)
 
 **필수 32건**은 바로 보입니다. 확장 22건과 후속 4건은 해당 화면 아래에서 펼칠 수 있습니다.
 
@@ -14,18 +14,15 @@
 <details>
 <summary><b>역할별 시작점과 첫 통합 점검</b></summary>
 
-먼저 [역할과 일정 #1](https://github.com/jeonghwiseong-design/RE-WIRE/issues/1)을 함께 확인하세요. **103개**는 기획에서 정한 세부 동작의 수이고, **58개**는 이를 묶은 GitHub 작업 수입니다.
+화면별 표에서 이슈 번호를 누르면 해당 작업이 열립니다. 먼저 1번에서 역할과 일정을 확인하세요. **103개**는 기획에서 정한 세부 동작의 수이고, **58개**는 이를 묶은 GitHub 작업 수입니다.
 
-| 하려는 일 | 먼저 열어볼 곳 |
+| 하려는 일 | 확인할 순서 |
 |---|---|
-| **기획** · 어떤 답을 근거로 판단할지 정하기 | [두 풀이 비교 #2](https://github.com/jeonghwiseong-design/RE-WIRE/issues/2) → [장별 판단표](../docs/functional-spec.md#장별-오류-판단표) |
-| **개발** · 사진 인식과 계산 연결하기 | [역할 분리 #3](https://github.com/jeonghwiseong-design/RE-WIRE/issues/3) → [기록 #4](https://github.com/jeonghwiseong-design/RE-WIRE/issues/4) 또는 [RC 계산기 #6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) |
-| **공동 검수** · 사진 한 장으로 처음부터 확인하기 | [첫 배포 점검 #21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21) → [검수 시나리오 9개](../docs/functional-spec.md#85-인수-시나리오와-자체-검증) |
+| **기획** · 어떤 답을 근거로 판단할지 정하기 | `두 풀이 비교 #2` → 장별 판단표 확인 |
+| **개발** · 사진 인식과 계산 연결하기 | `역할 분리 #3` → `기록 #4` 또는 `RC 계산기 #6` |
+| **공동 검수** · 사진 한 장으로 처음부터 확인하기 | `첫 배포 점검 #21` → [검수 시나리오 9개](../docs/functional-spec.md#85-인수-시나리오와-자체-검증) |
 
-[58개 작업과 선행 관계](issue-index.md#개발-순서와-선행-작업)　·　[기능명세서](../docs/functional-spec.md)　·　[103개 기획 결정](planning-review.md)　·　[전체 이슈](https://github.com/jeonghwiseong-design/RE-WIRE/issues)
-
-
-**첫 통합 점검**　[#6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) RC 검산 후 [#14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14)의 [종속전원 RLC 사례](../docs/advanced.md)를 [#21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21)에서 함께 확인합니다. 나머지 회로 확장은 별도입니다.
+**첫 통합 점검**　`#6` RC 검산 후 `#14`의 [종속전원 RLC 사례](../docs/advanced.md)를 `#21`에서 함께 확인합니다. 나머지 회로 확장은 별도입니다.
 
 </details>
 
@@ -47,8 +44,6 @@
 | [#13](https://github.com/jeonghwiseong-design/RE-WIRE/issues/13) | 어두운 화면에서도 전압 극성과 회로선이 분명한가요? | 후속 |
 
 </details>
-
-[↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
 ## 02 필기한 사진을 올리면
 
@@ -72,8 +67,6 @@
 
 </details>
 
-[↑ 화면 목록](#circuit-mri-화면별-작업-안내)
-
 ## 03 풀이 상태를 알려주면
 
 > “한 줄도 못 썼어요.” 이때는 답을 요구하지 않고 구할 물리량부터 묻습니다.
@@ -91,8 +84,6 @@
 | [#46](https://github.com/jeonghwiseong-design/RE-WIRE/issues/46) | 중간에 다른 질문을 해도 원래 풀던 단계로 돌아오나요? | 확장 |
 
 </details>
-
-[↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
 ## 04 회로와 계산을 확인하면
 
@@ -113,8 +104,6 @@
 | [#14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14) | 다른 회로를 추가할 때 검산할 수 있는 조건을 분명히 표시하나요? | 확장 |
 
 </details>
-
-[↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
 ## 05 왜 틀렸는지 좁혀 가면
 
@@ -141,8 +130,6 @@
 
 </details>
 
-[↑ 화면 목록](#circuit-mri-화면별-작업-안내)
-
 ## 06 회로를 바꿔 실험하면
 
 > “R₁을 두 배로 바꾸면 시정수도 두 배가 될까요?” 학생이 먼저 예측한 뒤 파형을 공개합니다.
@@ -162,8 +149,6 @@
 | [#51](https://github.com/jeonghwiseong-design/RE-WIRE/issues/51) | 원인이 여러 개라면 어떤 것부터 고쳐야 하는지 알려주나요? | 확장 |
 
 </details>
-
-[↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
 ## 07 원리를 이해하고 다시 풀면
 
@@ -185,8 +170,6 @@
 | [#52](https://github.com/jeonghwiseong-design/RE-WIRE/issues/52) | 같은 개념을 새 조건에 적용하는 문제의 난이도를 조절할 수 있나요? | 확장 |
 
 </details>
-
-[↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
 ## 08 학습을 마치고 돌아오면
 
@@ -210,8 +193,6 @@
 | [#58](https://github.com/jeonghwiseong-design/RE-WIRE/issues/58) | 시험 범위로 좁혀 1일·3일·7일 뒤 복습할 문제를 볼 수 있나요? | 후속 |
 
 </details>
-
-[↑ 화면 목록](#circuit-mri-화면별-작업-안내)
 
 ## 09 팀에서 준비하고 검수할 일
 
@@ -238,76 +219,74 @@
 
 </details>
 
-[↑ 화면 목록](#circuit-mri-화면별-작업-안내)
-
 ## 개발 순서와 선행 작업
 
 <details>
 <summary><b>기획 번호별 전체 표 펼치기 · 58건</b></summary>
 
-기획 번호(CM) 순으로 정리했습니다. GitHub 번호를 누르면 해당 작업의 요구사항과 검수 항목이 열립니다. 선행 열에서 먼저 완료할 작업을 확인하세요.
+기획 번호(CM)별 일정과 선행 이슈 번호를 확인하는 표입니다. 실제 이슈는 위 화면별 목록에서 엽니다.
 
 P0 필수 32건 · P1 확장 22건 · P2 후속 4건
 
 | GitHub | 개발 작업 | 우선순위 | 마일스톤 | 선행 |
 |---|---|---|---|---|
-| [#1](https://github.com/jeonghwiseong-design/RE-WIRE/issues/1) | [CM-001] 제출 일정과 개발·검수 역할 합의 | P0 | M0 준비 · 12/29~1/3 | 없음 |
-| [#2](https://github.com/jeonghwiseong-design/RE-WIRE/issues/2) | [CM-002] 같은 2 ms를 낸 두 풀이의 기준표 고정 | P0 | M0 준비 · 12/29~1/3 | [#1](https://github.com/jeonghwiseong-design/RE-WIRE/issues/1) |
-| [#3](https://github.com/jeonghwiseong-design/RE-WIRE/issues/3) | [CM-003] Claude와 로컬 계산 모듈의 경계 설정 | P0 | M0 준비 · 12/29~1/3 | [#1](https://github.com/jeonghwiseong-design/RE-WIRE/issues/1) |
-| [#4](https://github.com/jeonghwiseong-design/RE-WIRE/issues/4) | [CM-004] 문항 버전과 관찰 이력을 SQLite에 연결 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#3](https://github.com/jeonghwiseong-design/RE-WIRE/issues/3) |
-| [#7](https://github.com/jeonghwiseong-design/RE-WIRE/issues/7) | [CM-005] 유료 요청의 상한과 장애 복구 구현 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#4](https://github.com/jeonghwiseong-design/RE-WIRE/issues/4) |
-| [#8](https://github.com/jeonghwiseong-design/RE-WIRE/issues/8) | [CM-006] Streamlit 진단 화면과 단계별 작업 영역 구성 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#4](https://github.com/jeonghwiseong-design/RE-WIRE/issues/4) |
-| [#12](https://github.com/jeonghwiseong-design/RE-WIRE/issues/12) | [CM-007] 사진·텍스트 통합 입력과 예제 시작 제공 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#2](https://github.com/jeonghwiseong-design/RE-WIRE/issues/2), [#8](https://github.com/jeonghwiseong-design/RE-WIRE/issues/8) |
-| [#17](https://github.com/jeonghwiseong-design/RE-WIRE/issues/17) | [CM-008] 이미지 가림·전송 확인·원본 삭제 구현 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#12](https://github.com/jeonghwiseong-design/RE-WIRE/issues/12) |
-| [#16](https://github.com/jeonghwiseong-design/RE-WIRE/issues/16) | [CM-009] 네 가지 시작 상태와 자기평가 수집 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#12](https://github.com/jeonghwiseong-design/RE-WIRE/issues/12) |
-| [#18](https://github.com/jeonghwiseong-design/RE-WIRE/issues/18) | [CM-010] 혼합 필기 한 장에서 원본·변환·풀이 분리 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#7](https://github.com/jeonghwiseong-design/RE-WIRE/issues/7), [#17](https://github.com/jeonghwiseong-design/RE-WIRE/issues/17) |
-| [#19](https://github.com/jeonghwiseong-design/RE-WIRE/issues/19) | [CM-011] 원본과 디지털 회로도를 대조하고 수정 허용 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#18](https://github.com/jeonghwiseong-design/RE-WIRE/issues/18) |
-| [#20](https://github.com/jeonghwiseong-design/RE-WIRE/issues/20) | [CM-012] 단위·초기조건·지원 범위에 따라 검산 분기 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#19](https://github.com/jeonghwiseong-design/RE-WIRE/issues/19) |
-| [#5](https://github.com/jeonghwiseong-design/RE-WIRE/issues/5) | [CM-013] 13개 장과 91개 절의 개념 관계 인덱스 구축 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#2](https://github.com/jeonghwiseong-design/RE-WIRE/issues/2) |
-| [#9](https://github.com/jeonghwiseong-design/RE-WIRE/issues/9) | [CM-014] 오개념 카드와 교재 근거를 연결 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#5](https://github.com/jeonghwiseong-design/RE-WIRE/issues/5) |
-| [#11](https://github.com/jeonghwiseong-design/RE-WIRE/issues/11) | [CM-015] 진단 질문과 응답 확률표 검수 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#9](https://github.com/jeonghwiseong-design/RE-WIRE/issues/9) |
-| [#6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) | [CM-016] RC 기준 계산기와 수치 동등성 판정 구현 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#2](https://github.com/jeonghwiseong-design/RE-WIRE/issues/2), [#3](https://github.com/jeonghwiseong-design/RE-WIRE/issues/3) |
-| [#10](https://github.com/jeonghwiseong-design/RE-WIRE/issues/10) | [CM-017] 분압형 RC의 ngspice 검산과 불일치 처리 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#6](https://github.com/jeonghwiseong-design/RE-WIRE/issues/6) |
-| [#21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21) | [CM-018] 첫 배포에서 혼합 사진부터 검산까지 인수 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | [#16](https://github.com/jeonghwiseong-design/RE-WIRE/issues/16), [#20](https://github.com/jeonghwiseong-design/RE-WIRE/issues/20), [#11](https://github.com/jeonghwiseong-design/RE-WIRE/issues/11), [#10](https://github.com/jeonghwiseong-design/RE-WIRE/issues/10) |
-| [#22](https://github.com/jeonghwiseong-design/RE-WIRE/issues/22) | [CM-019] 풀이 의존관계에서 최초 오류와 파생 오류 분리 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#16](https://github.com/jeonghwiseong-design/RE-WIRE/issues/16), [#20](https://github.com/jeonghwiseong-design/RE-WIRE/issues/20), [#9](https://github.com/jeonghwiseong-design/RE-WIRE/issues/9), [#10](https://github.com/jeonghwiseong-design/RE-WIRE/issues/10) |
-| [#23](https://github.com/jeonghwiseong-design/RE-WIRE/issues/23) | [CM-020] 다른 단원의 공통 선수 개념과 경쟁 가설 추출 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#22](https://github.com/jeonghwiseong-design/RE-WIRE/issues/22) |
-| [#25](https://github.com/jeonghwiseong-design/RE-WIRE/issues/25) | [CM-021] 서술 응답 분류와 베이즈 갱신 구현 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#11](https://github.com/jeonghwiseong-design/RE-WIRE/issues/11), [#23](https://github.com/jeonghwiseong-design/RE-WIRE/issues/23) |
-| [#26](https://github.com/jeonghwiseong-design/RE-WIRE/issues/26) | [CM-022] 정보이득 최대 질문 또는 진단 실험 선정 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#25](https://github.com/jeonghwiseong-design/RE-WIRE/issues/25) |
-| [#27](https://github.com/jeonghwiseong-design/RE-WIRE/issues/27) | [CM-023] 3회 기본 진단과 추가 2회 동의·종료 분기 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#26](https://github.com/jeonghwiseong-design/RE-WIRE/issues/26) |
-| [#24](https://github.com/jeonghwiseong-design/RE-WIRE/issues/24) | [CM-024] 오개념과 기준 이론의 예측이 갈리는 반례 생성 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#9](https://github.com/jeonghwiseong-design/RE-WIRE/issues/9), [#10](https://github.com/jeonghwiseong-design/RE-WIRE/issues/10), [#23](https://github.com/jeonghwiseong-design/RE-WIRE/issues/23) |
-| [#28](https://github.com/jeonghwiseong-design/RE-WIRE/issues/28) | [CM-025] 학생의 예측을 먼저 받고 검증 파형과 비교 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#27](https://github.com/jeonghwiseong-design/RE-WIRE/issues/27), [#24](https://github.com/jeonghwiseong-design/RE-WIRE/issues/24) |
-| [#29](https://github.com/jeonghwiseong-design/RE-WIRE/issues/29) | [CM-026] 학생의 기호로 원리 설명과 식 수정 연결 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#28](https://github.com/jeonghwiseong-design/RE-WIRE/issues/28) |
-| [#30](https://github.com/jeonghwiseong-design/RE-WIRE/issues/30) | [CM-027] 미노출 변형 문제로 수치와 근거 분리 평가 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#29](https://github.com/jeonghwiseong-design/RE-WIRE/issues/29) |
-| [#31](https://github.com/jeonghwiseong-design/RE-WIRE/issues/31) | [CM-028] 재진단 횟수 제한과 검증 근거 요약 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#30](https://github.com/jeonghwiseong-design/RE-WIRE/issues/30) |
-| [#32](https://github.com/jeonghwiseong-design/RE-WIRE/issues/32) | [CM-029] 부분 지도에 근거 기반 4단계 상태 표시 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#31](https://github.com/jeonghwiseong-design/RE-WIRE/issues/31) |
-| [#33](https://github.com/jeonghwiseong-design/RE-WIRE/issues/33) | [CM-030] 13개 장 대표 경로를 통합 검수 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | [#21](https://github.com/jeonghwiseong-design/RE-WIRE/issues/21), [#32](https://github.com/jeonghwiseong-design/RE-WIRE/issues/32) |
-| [#34](https://github.com/jeonghwiseong-design/RE-WIRE/issues/34) | [CM-031] 두 팀원 교차 검증과 회귀 결과 집계 | P0 | M3 자체 검증 · 1/18~24 | [#33](https://github.com/jeonghwiseong-design/RE-WIRE/issues/33) |
-| [#40](https://github.com/jeonghwiseong-design/RE-WIRE/issues/40) | [CM-032] 최종 배포 고정과 제출 링크 점검 | P0 | M4 제출 및 유지 · 1/25~2/5 | [#34](https://github.com/jeonghwiseong-design/RE-WIRE/issues/34) |
-| [#36](https://github.com/jeonghwiseong-design/RE-WIRE/issues/36) | [CM-033] 신호와 시스템 보충 설명을 선택 제공 | P1 | 옵션 · 핵심 기능 통과 후 | [#29](https://github.com/jeonghwiseong-design/RE-WIRE/issues/29) |
-| [#35](https://github.com/jeonghwiseong-design/RE-WIRE/issues/35) | [CM-034] 소자값 조절과 최신 계산 결과만 반영 | P1 | 옵션 · 핵심 기능 통과 후 | [#28](https://github.com/jeonghwiseong-design/RE-WIRE/issues/28) |
-| [#37](https://github.com/jeonghwiseong-design/RE-WIRE/issues/37) | [CM-035] 전체 지도와 현재 문제 지도 전환 및 근거 열람 | P1 | 옵션 · 핵심 기능 통과 후 | [#32](https://github.com/jeonghwiseong-design/RE-WIRE/issues/32) |
-| [#39](https://github.com/jeonghwiseong-design/RE-WIRE/issues/39) | [CM-036] Blind Spot 후보와 교정 이력 조회 | P1 | 옵션 · 핵심 기능 통과 후 | [#32](https://github.com/jeonghwiseong-design/RE-WIRE/issues/32) |
-| [#41](https://github.com/jeonghwiseong-design/RE-WIRE/issues/41) | [CM-037] 선수 경로와 첫 복습 이유 추천 | P1 | 옵션 · 핵심 기능 통과 후 | [#32](https://github.com/jeonghwiseong-design/RE-WIRE/issues/32) |
-| [#15](https://github.com/jeonghwiseong-design/RE-WIRE/issues/15) | [CM-038] 신규 오개념 후보 검토 대기열 구현 | P1 | 옵션 · 핵심 기능 통과 후 | [#9](https://github.com/jeonghwiseong-design/RE-WIRE/issues/9) |
-| [#42](https://github.com/jeonghwiseong-design/RE-WIRE/issues/42) | [CM-039] 교재 키워드·의미·그래프 검색 결합 | P1 | 옵션 · 핵심 기능 통과 후 | [#29](https://github.com/jeonghwiseong-design/RE-WIRE/issues/29) |
-| [#14](https://github.com/jeonghwiseong-design/RE-WIRE/issues/14) | [CM-040] 검산 지원 목록을 다른 선형 회로로 확장 | P1 | 옵션 · 핵심 기능 통과 후 | [#10](https://github.com/jeonghwiseong-design/RE-WIRE/issues/10) |
-| [#43](https://github.com/jeonghwiseong-design/RE-WIRE/issues/43) | [CM-041] 파형 확대·커서·측정점 선택 구현 | P1 | 옵션 · 핵심 기능 통과 후 | [#35](https://github.com/jeonghwiseong-design/RE-WIRE/issues/35) |
-| [#44](https://github.com/jeonghwiseong-design/RE-WIRE/issues/44) | [CM-042] 여러 장의 풀이 순서와 대상 소문항 확인 | P1 | 옵션 · 핵심 기능 통과 후 | [#19](https://github.com/jeonghwiseong-design/RE-WIRE/issues/19) |
-| [#45](https://github.com/jeonghwiseong-design/RE-WIRE/issues/45) | [CM-043] 인식 중 자기평가와 실제 모듈 상태 병행 | P1 | 옵션 · 핵심 기능 통과 후 | [#16](https://github.com/jeonghwiseong-design/RE-WIRE/issues/16), [#18](https://github.com/jeonghwiseong-design/RE-WIRE/issues/18) |
-| [#46](https://github.com/jeonghwiseong-design/RE-WIRE/issues/46) | [CM-044] 단계별 대화 접기와 중간 질문 후 복귀 | P1 | 옵션 · 핵심 기능 통과 후 | [#30](https://github.com/jeonghwiseong-design/RE-WIRE/issues/30) |
-| [#47](https://github.com/jeonghwiseong-design/RE-WIRE/issues/47) | [CM-045] 수식·이미지 영역·소자 강조 연결 | P1 | 옵션 · 핵심 기능 통과 후 | [#19](https://github.com/jeonghwiseong-design/RE-WIRE/issues/19), [#22](https://github.com/jeonghwiseong-design/RE-WIRE/issues/22) |
-| [#48](https://github.com/jeonghwiseong-design/RE-WIRE/issues/48) | [CM-046] 태블릿·모바일 레이아웃과 수식 미리보기 | P1 | 옵션 · 핵심 기능 통과 후 | [#16](https://github.com/jeonghwiseong-design/RE-WIRE/issues/16), [#19](https://github.com/jeonghwiseong-design/RE-WIRE/issues/19) |
-| [#49](https://github.com/jeonghwiseong-design/RE-WIRE/issues/49) | [CM-047] 교정·반복·최근성에 따른 개인 이력 가중치 적용 | P1 | 옵션 · 핵심 기능 통과 후 | [#32](https://github.com/jeonghwiseong-design/RE-WIRE/issues/32) |
-| [#50](https://github.com/jeonghwiseong-design/RE-WIRE/issues/50) | [CM-048] 진단 종료 후 확률 변화와 근거 요약 열기 | P1 | 옵션 · 핵심 기능 통과 후 | [#31](https://github.com/jeonghwiseong-design/RE-WIRE/issues/31) |
-| [#51](https://github.com/jeonghwiseong-design/RE-WIRE/issues/51) | [CM-049] 복수 원인 교정 순서와 재발 전략 선택 | P1 | 옵션 · 핵심 기능 통과 후 | [#31](https://github.com/jeonghwiseong-design/RE-WIRE/issues/31) |
-| [#52](https://github.com/jeonghwiseong-design/RE-WIRE/issues/52) | [CM-050] 전이 문항 난이도 조절 | P1 | 옵션 · 핵심 기능 통과 후 | [#30](https://github.com/jeonghwiseong-design/RE-WIRE/issues/30) |
-| [#53](https://github.com/jeonghwiseong-design/RE-WIRE/issues/53) | [CM-051] 게스트와 계정 기록 분리 및 삭제·내보내기 | P1 | 옵션 · 핵심 기능 통과 후 | [#32](https://github.com/jeonghwiseong-design/RE-WIRE/issues/32) |
-| [#56](https://github.com/jeonghwiseong-design/RE-WIRE/issues/56) | [CM-052] 오류별 이력 검색과 동일·변형 재도전 | P1 | 옵션 · 핵심 기능 통과 후 | [#53](https://github.com/jeonghwiseong-design/RE-WIRE/issues/53) |
-| [#57](https://github.com/jeonghwiseong-design/RE-WIRE/issues/57) | [CM-053] 첫 화면 분기와 접이식 탐색 메뉴 연결 | P1 | 옵션 · 핵심 기능 통과 후 | [#53](https://github.com/jeonghwiseong-design/RE-WIRE/issues/53) |
-| [#54](https://github.com/jeonghwiseong-design/RE-WIRE/issues/54) | [CM-054] 이의 제기 재검증과 판정 정정 구현 | P1 | 옵션 · 핵심 기능 통과 후 | [#32](https://github.com/jeonghwiseong-design/RE-WIRE/issues/32) |
-| [#58](https://github.com/jeonghwiseong-design/RE-WIRE/issues/58) | [CM-055] 1·3·7일 복습과 시험 범위 필터 연결 | P2 | 후속 · 일정 미정 | [#41](https://github.com/jeonghwiseong-design/RE-WIRE/issues/41), [#53](https://github.com/jeonghwiseong-design/RE-WIRE/issues/53) |
-| [#55](https://github.com/jeonghwiseong-design/RE-WIRE/issues/55) | [CM-056] 이미지 확대·영역 질문·직접 표시 확장 | P2 | 후속 · 일정 미정 | [#47](https://github.com/jeonghwiseong-design/RE-WIRE/issues/47) |
-| [#13](https://github.com/jeonghwiseong-design/RE-WIRE/issues/13) | [CM-057] 수동 다크모드의 회로·수식 대비 검수 | P2 | 후속 · 일정 미정 | [#8](https://github.com/jeonghwiseong-design/RE-WIRE/issues/8) |
-| [#59](https://github.com/jeonghwiseong-design/RE-WIRE/issues/59) | [CM-058] 권한 분리된 검증 대시보드와 버전별 실패 추적 | P2 | 후속 · 일정 미정 | [#34](https://github.com/jeonghwiseong-design/RE-WIRE/issues/34), [#53](https://github.com/jeonghwiseong-design/RE-WIRE/issues/53) |
+| `#1` | [CM-001] 제출 일정과 개발·검수 역할 합의 | P0 | M0 준비 · 12/29~1/3 | 없음 |
+| `#2` | [CM-002] 같은 2 ms를 낸 두 풀이의 기준표 고정 | P0 | M0 준비 · 12/29~1/3 | `#1` |
+| `#3` | [CM-003] Claude와 로컬 계산 모듈의 경계 설정 | P0 | M0 준비 · 12/29~1/3 | `#1` |
+| `#4` | [CM-004] 문항 버전과 관찰 이력을 SQLite에 연결 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#3` |
+| `#7` | [CM-005] 유료 요청의 상한과 장애 복구 구현 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#4` |
+| `#8` | [CM-006] Streamlit 진단 화면과 단계별 작업 영역 구성 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#4` |
+| `#12` | [CM-007] 사진·텍스트 통합 입력과 예제 시작 제공 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#2`, `#8` |
+| `#17` | [CM-008] 이미지 가림·전송 확인·원본 삭제 구현 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#12` |
+| `#16` | [CM-009] 네 가지 시작 상태와 자기평가 수집 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#12` |
+| `#18` | [CM-010] 혼합 필기 한 장에서 원본·변환·풀이 분리 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#7`, `#17` |
+| `#19` | [CM-011] 원본과 디지털 회로도를 대조하고 수정 허용 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#18` |
+| `#20` | [CM-012] 단위·초기조건·지원 범위에 따라 검산 분기 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#19` |
+| `#5` | [CM-013] 13개 장과 91개 절의 개념 관계 인덱스 구축 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#2` |
+| `#9` | [CM-014] 오개념 카드와 교재 근거를 연결 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#5` |
+| `#11` | [CM-015] 진단 질문과 응답 확률표 검수 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#9` |
+| `#6` | [CM-016] RC 기준 계산기와 수치 동등성 판정 구현 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#2`, `#3` |
+| `#10` | [CM-017] 분압형 RC의 ngspice 검산과 불일치 처리 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#6` |
+| `#21` | [CM-018] 첫 배포에서 혼합 사진부터 검산까지 인수 | P0 | M1 첫 배포와 RC 검산 · 1/4~10 | `#16`, `#20`, `#11`, `#10` |
+| `#22` | [CM-019] 풀이 의존관계에서 최초 오류와 파생 오류 분리 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#16`, `#20`, `#9`, `#10` |
+| `#23` | [CM-020] 다른 단원의 공통 선수 개념과 경쟁 가설 추출 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#22` |
+| `#25` | [CM-021] 서술 응답 분류와 베이즈 갱신 구현 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#11`, `#23` |
+| `#26` | [CM-022] 정보이득 최대 질문 또는 진단 실험 선정 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#25` |
+| `#27` | [CM-023] 3회 기본 진단과 추가 2회 동의·종료 분기 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#26` |
+| `#24` | [CM-024] 오개념과 기준 이론의 예측이 갈리는 반례 생성 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#9`, `#10`, `#23` |
+| `#28` | [CM-025] 학생의 예측을 먼저 받고 검증 파형과 비교 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#27`, `#24` |
+| `#29` | [CM-026] 학생의 기호로 원리 설명과 식 수정 연결 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#28` |
+| `#30` | [CM-027] 미노출 변형 문제로 수치와 근거 분리 평가 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#29` |
+| `#31` | [CM-028] 재진단 횟수 제한과 검증 근거 요약 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#30` |
+| `#32` | [CM-029] 부분 지도에 근거 기반 4단계 상태 표시 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#31` |
+| `#33` | [CM-030] 13개 장 대표 경로를 통합 검수 | P0 | M2 진단·교정·기록 연결 · 1/11~17 | `#21`, `#32` |
+| `#34` | [CM-031] 두 팀원 교차 검증과 회귀 결과 집계 | P0 | M3 자체 검증 · 1/18~24 | `#33` |
+| `#40` | [CM-032] 최종 배포 고정과 제출 링크 점검 | P0 | M4 제출 및 유지 · 1/25~2/5 | `#34` |
+| `#36` | [CM-033] 신호와 시스템 보충 설명을 선택 제공 | P1 | 옵션 · 핵심 기능 통과 후 | `#29` |
+| `#35` | [CM-034] 소자값 조절과 최신 계산 결과만 반영 | P1 | 옵션 · 핵심 기능 통과 후 | `#28` |
+| `#37` | [CM-035] 전체 지도와 현재 문제 지도 전환 및 근거 열람 | P1 | 옵션 · 핵심 기능 통과 후 | `#32` |
+| `#39` | [CM-036] Blind Spot 후보와 교정 이력 조회 | P1 | 옵션 · 핵심 기능 통과 후 | `#32` |
+| `#41` | [CM-037] 선수 경로와 첫 복습 이유 추천 | P1 | 옵션 · 핵심 기능 통과 후 | `#32` |
+| `#15` | [CM-038] 신규 오개념 후보 검토 대기열 구현 | P1 | 옵션 · 핵심 기능 통과 후 | `#9` |
+| `#42` | [CM-039] 교재 키워드·의미·그래프 검색 결합 | P1 | 옵션 · 핵심 기능 통과 후 | `#29` |
+| `#14` | [CM-040] 검산 지원 목록을 다른 선형 회로로 확장 | P1 | 옵션 · 핵심 기능 통과 후 | `#10` |
+| `#43` | [CM-041] 파형 확대·커서·측정점 선택 구현 | P1 | 옵션 · 핵심 기능 통과 후 | `#35` |
+| `#44` | [CM-042] 여러 장의 풀이 순서와 대상 소문항 확인 | P1 | 옵션 · 핵심 기능 통과 후 | `#19` |
+| `#45` | [CM-043] 인식 중 자기평가와 실제 모듈 상태 병행 | P1 | 옵션 · 핵심 기능 통과 후 | `#16`, `#18` |
+| `#46` | [CM-044] 단계별 대화 접기와 중간 질문 후 복귀 | P1 | 옵션 · 핵심 기능 통과 후 | `#30` |
+| `#47` | [CM-045] 수식·이미지 영역·소자 강조 연결 | P1 | 옵션 · 핵심 기능 통과 후 | `#19`, `#22` |
+| `#48` | [CM-046] 태블릿·모바일 레이아웃과 수식 미리보기 | P1 | 옵션 · 핵심 기능 통과 후 | `#16`, `#19` |
+| `#49` | [CM-047] 교정·반복·최근성에 따른 개인 이력 가중치 적용 | P1 | 옵션 · 핵심 기능 통과 후 | `#32` |
+| `#50` | [CM-048] 진단 종료 후 확률 변화와 근거 요약 열기 | P1 | 옵션 · 핵심 기능 통과 후 | `#31` |
+| `#51` | [CM-049] 복수 원인 교정 순서와 재발 전략 선택 | P1 | 옵션 · 핵심 기능 통과 후 | `#31` |
+| `#52` | [CM-050] 전이 문항 난이도 조절 | P1 | 옵션 · 핵심 기능 통과 후 | `#30` |
+| `#53` | [CM-051] 게스트와 계정 기록 분리 및 삭제·내보내기 | P1 | 옵션 · 핵심 기능 통과 후 | `#32` |
+| `#56` | [CM-052] 오류별 이력 검색과 동일·변형 재도전 | P1 | 옵션 · 핵심 기능 통과 후 | `#53` |
+| `#57` | [CM-053] 첫 화면 분기와 접이식 탐색 메뉴 연결 | P1 | 옵션 · 핵심 기능 통과 후 | `#53` |
+| `#54` | [CM-054] 이의 제기 재검증과 판정 정정 구현 | P1 | 옵션 · 핵심 기능 통과 후 | `#32` |
+| `#58` | [CM-055] 1·3·7일 복습과 시험 범위 필터 연결 | P2 | 후속 · 일정 미정 | `#41`, `#53` |
+| `#55` | [CM-056] 이미지 확대·영역 질문·직접 표시 확장 | P2 | 후속 · 일정 미정 | `#47` |
+| `#13` | [CM-057] 수동 다크모드의 회로·수식 대비 검수 | P2 | 후속 · 일정 미정 | `#8` |
+| `#59` | [CM-058] 권한 분리된 검증 대시보드와 버전별 실패 추적 | P2 | 후속 · 일정 미정 | `#34`, `#53` |
 
 </details>
